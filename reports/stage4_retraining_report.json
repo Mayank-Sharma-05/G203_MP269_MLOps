@@ -1,0 +1,17 @@
+{
+  "training_rows_original_cleaned": 1000,
+  "later_rows_added": 300,
+  "combined_training_rows": 1300,
+  "holdout_rows_predicted": 250,
+  "candidate_model": "models\\model_stage4_candidate.joblib",
+  "holdout_predictions": "predictions\\holdout_predictions.csv",
+  "promotion_decision": "Candidate saved separately; not promoted to champion because later-data R2 is negative and holdout labels are unavailable for independent evaluation.",
+  "stage2_cleaning_report": {
+    "original_rows": 1053,
+    "cleaned_rows": 1000,
+    "duplicates_removed": 53,
+    "stuck_sensor_values_replaced": 86,
+    "target_typos_fixed": 8,
+    "target_gap_ratio": 2.983
+  }
+}

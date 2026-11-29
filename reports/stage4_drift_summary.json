@@ -1,0 +1,20 @@
+{
+  "reference_dataset": "data\\raw\\train.csv",
+  "current_dataset": "data\\raw\\later.csv",
+  "psi_threshold": 0.2,
+  "features_checked": 9,
+  "drifted_features": [
+    "screen_hours",
+    "video_minutes",
+    "wifi_hours",
+    "gb_per_day"
+  ],
+  "stable_features": [
+    "age",
+    "apps_installed",
+    "plan_gb_limit",
+    "phone_tier",
+    "circle"
+  ],
+  "overall_drift_detected": true
+}

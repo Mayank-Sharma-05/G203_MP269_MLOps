@@ -1,0 +1,10 @@
+feature,type,train_missing_pct,later_missing_pct,missing_rate_change_pct,psi,drift_status
+age,numeric,0.0,0.0,0.0,0.0228,STABLE
+screen_hours,numeric,0.0,0.0,0.0,6.6453,DRIFT
+apps_installed,numeric,0.0,0.0,0.0,0.0408,STABLE
+plan_gb_limit,numeric,0.0,0.0,0.0,0.0611,STABLE
+video_minutes,numeric,4.84,0.0,-4.84,0.5437,DRIFT
+wifi_hours,numeric,8.55,0.0,-8.55,1.0401,DRIFT
+phone_tier,categorical,0.0,0.0,0.0,0.0204,STABLE
+circle,categorical,0.0,0.0,0.0,0.004,STABLE
+gb_per_day,numeric,0.0,0.0,0.0,3.684,DRIFT

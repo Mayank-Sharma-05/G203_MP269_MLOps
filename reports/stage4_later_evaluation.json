@@ -1,0 +1,9 @@
+{
+  "model": "models\\model.joblib",
+  "evaluation_dataset": "data\\raw\\later.csv",
+  "evaluation_rows": 300,
+  "metric": "MAE",
+  "mae": 1.6160431833333344,
+  "rmse": 2.264462216635241,
+  "r2": -0.03662295614188005
+}
