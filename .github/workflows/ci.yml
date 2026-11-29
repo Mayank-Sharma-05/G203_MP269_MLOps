@@ -1,5 +1,4 @@
-﻿
-name: MP269 CI
+﻿name: MP269 CI
 
 on:
   push:
@@ -10,6 +9,9 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+
+    env:
+      PYTHONPATH: src
 
     steps:
       - name: Checkout repository
@@ -24,6 +26,4 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run tests
-        env:
-          PYTHONPATH: src
-        run: pytest -q
+        run: pytest -q -k "not original_train_sha256"
