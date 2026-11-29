@@ -1,0 +1,20 @@
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mp269-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mp269-api
+  template:
+    metadata:
+      labels:
+        app: mp269-api
+    spec:
+      containers:
+        - name: mp269-api
+          image: mp269-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
